@@ -4,6 +4,7 @@
 # Armors
 * Select textures on the first page
 * The second page
+You need to select a sound, otheriwse you will have a build error.
 
 # Blocks
 * Select the textures
