@@ -17,7 +17,7 @@ To have a drop, use a Loot table with the same registry name for the block and t
 
 # Foods
 * First page
-* Second page (except Eating speed and Food animation)
+* Second page (except Eating speed)
 
 #Fuels
 
