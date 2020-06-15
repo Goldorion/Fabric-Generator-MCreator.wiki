@@ -30,6 +30,9 @@
 * Enchantment glint
 * Enchantability
 
+## Itemgroups
+* Everything except the Search bar, and the reorganization of the Creative tabs
+
 ## Loot tables
 * Everything
 
@@ -42,9 +45,6 @@
 ## Tools
 * First page
 * Second page (except the Shears, Multi Tool and Special tool)
-
-## Itemgroups
-* Everything
 
 ## Biomes
 * Everything except custom trees and custom entity spawning rules
