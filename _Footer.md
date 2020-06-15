@@ -1,0 +1,1 @@
+MCreatorFabricGenerator, unless otherwise indicated is licensed under the GNU Lesser General Public License, version 3.0
