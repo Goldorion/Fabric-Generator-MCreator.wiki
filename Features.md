@@ -1,38 +1,50 @@
-# Advancements
-* Everything except the custom trigger
+## Advancements
+* Everything except the procedural trigger
 
-# Armors
+## Armors
 * Select textures on the first page
-* The second page
-You need to select a sound, otheriwse you will have a build error.
+* On the second page You need to select a sound, otheriwse you will have a build error.
 
-# Blocks
+## Blocks
 * Select the textures
-* Tool tips
-* The Block Rotation mod
+* Tooltips
+* Rotational blocks
 * Block bounding box
-* General properties section (except "Has gravity?" and "Can walk through the block?")
-* Tool Able to destroy it and Tool harvest level able to break with drop
-To have a drop, use a Loot table with the same registry name for the block and the loot table
+* Falling blocks
+* General properties section  (except 'Can walk through the block?')
+* Ticking
+* Tool Able to destroy it and Tool harvest level able to break with a drop. To have a drop, use a Loot table with the same registry name for the block and the loot table
 
-# Foods
+## Foods
 * First page
 * Second page (except Eating speed)
 
-#Fuels
+## Fuels
+* Everything
 
-#Functions
+## Functions
+* Everything
 
-#Items
-* First page
-* Second page
+## Items
+* Tooltips
+* Enchantment glint
+* Enchantability
 
-# Loot tables
+## Loot tables
+* Everything
 
-# Recipes
+## Recipes
+* Everything
 
-# Tags
+## Tags
+* Everything
 
-# Tools
+## Tools
 * First page
 * Second page (except the Shears, Multi Tool and Special tool)
+
+## Itemgroups
+* Everything
+
+## Biomes
+* Everything except custom trees and custom entity spawning rules
