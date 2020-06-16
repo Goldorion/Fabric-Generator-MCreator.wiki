@@ -1,12 +1,12 @@
-## Advancements
+### Advancements
 * Everything except the procedural trigger
 
-## Armors
+### Armors
 * Select textures on the first page
 * On the second page You need to select a sound, otheriwse you will have a build error.
 
-## Blocks
-* Select the textures
+### Blocks
+* Selecting the textures
 * Tooltips
 * Rotational blocks
 * Block bounding box
@@ -15,36 +15,37 @@
 * Ticking
 * Tool Able to destroy it and Tool harvest level able to break with a drop. To have a drop, use a Loot table with the same registry name for the block and the loot table
 
-## Foods
+### Foods
 * First page
 * Second page (except Eating speed)
 
-## Fuels
+### Fuels
 * Everything
 
-## Functions
+### Functions
 * Everything
 
-## Items
-* Tooltips
-* Enchantment glint
-* Enchantability
+### Items
+* Everything except inventory items
 
-## Itemgroups
-* Everything except the Search bar, and the reorganization of the Creative tabs
+### Itemgroups
+* Everything except the reorganization of the Creative tabs
 
-## Loot tables
+### Loot tables
 * Everything
 
-## Recipes
+### Recipes
 * Everything
 
-## Tags
+### Tags
 * Everything
 
-## Tools
+### Tools
 * First page
 * Second page (except the Shears, Multi Tool and Special tool)
 
-## Biomes
+### Biomes
 * Everything except custom trees and custom entity spawning rules
+
+### Plants
+* Everything except tall/growable plants
