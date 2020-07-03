@@ -1,9 +1,10 @@
+## IMPORTANT NOTE: Exporting the mod via mcreator doesn't work due to a critical bug in 0.6.1, we have fixed it in 0.6.2. You would need to run a build and manually extract the mod file from <workspacedir>/build/libs/modid.jar. More info on this issue: #40
 ### Advancements
 * Everything except the procedural trigger
 
 ### Armors
 * Select textures on the first page
-* On the second page You need to select a sound, otheriwse you will have a build error.
+* On the second page You need to select a sound, otherwise you will have a build error.
 
 ### Blocks
 * Selecting the textures
