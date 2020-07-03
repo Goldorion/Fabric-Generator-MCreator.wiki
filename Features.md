@@ -1,6 +1,6 @@
-## IMPORTANT NOTE: Exporting the mod via mcreator doesn't work due to a critical bug in 0.6.1, we have fixed it in 0.6.2. You would need to run a build and manually extract the mod file from <workspacedir>/build/libs/modid.jar. More info on this issue: #40
+## IMPORTANT NOTE: Exporting the mod via mcreator doesn't work due to a critical bug in 0.6.1, we have fixed it in 0.6.2. You would need to run a build and manually extract the mod file from <workspacedir>/build/libs/modid-1.0.jar. More info [here](https://github.com/ClothCreators/MCreatorFabricGenerator/issues/40). 
 ### Advancements
-* Everything except the procedural trigger
+* Everything except for procedure triggers
 
 ### Armors
 * Select textures on the first page
