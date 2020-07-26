@@ -57,5 +57,14 @@
 - Swing entity's main hand
 - Swing entity's off hand
 - Get entity's velocity x
+- Get entity's velocity y
+- Get entity's velocity z
+- Execute a command as the server
+- Create an explosion
+- Send a chat message to all players in the world
 
 ### Global triggers
+- World ticks
+- Player right clicks on block
+- Player right clicks on entity
+- Player right clicks while holding item
