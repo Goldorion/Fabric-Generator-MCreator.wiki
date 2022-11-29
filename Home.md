@@ -7,6 +7,7 @@ _Mods will require [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fab
 ##Unfinished elements.
 
 ### Partially supported elements (almost completed)
+* Armor
 * Biome
 * Living entity
   
